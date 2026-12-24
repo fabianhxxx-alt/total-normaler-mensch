@@ -4,8 +4,9 @@ Ihr seid winzige Aliens und steckt **in** Günther, einem künstlichen Menschen.
 ganz normale Menschen-Situationen. Niemand darf merken, dass er nicht echt ist. 1–4 Spieler, ein Level dauert etwa 8 Minuten.
 
 ## Starten
-1. `TotalNormal.exe` starten (zum Ausprobieren: **Allein spielen**).
-   **Mit Freunden:** Bei allen muss Steam laufen. Einer wählt **Lobby eröffnen** und schickt den Code, der oben rechts steht (oder `Esc` → *Code kopieren*). Die anderen tippen ihn im Menü ein und drücken **Beitreten**. Das geht auch mitten im Level. Alle brauchen dieselbe Version (steht unten im Menü). Ohne Steam geht es nur im selben WLAN.
+1. `TotalNormal.exe` starten. Beim ersten Mal **Tutorial: hier anfangen!** drücken: 14 kurze Lektionen, eine Sache nach der anderen, ohne Zeitdruck.
+   Danach **Allein spielen** oder:
+   **Mit Freunden:** Bei allen muss Steam laufen. Einer wählt **Mit Freunden spielen** → **Lobby eröffnen** und schickt den Code, der oben rechts steht (oder `Esc` → *Code kopieren*). Die anderen tippen ihn im Menü ein und drücken **Beitreten**. Das geht auch mitten im Level. Alle brauchen dieselbe Version (steht unten im Menü). Ohne Steam geht es nur im selben WLAN.
 2. Probiert in Ruhe die Steuerplätze aus. Drückt dann alle im Kopf links auf den grünen Knopf **BEREIT**.
 3. Ein anderes Level? Der orange Knopf **LEVEL** daneben schaltet weiter. Geschafft = nächstes Level, enttarnt = noch einmal dasselbe.
 
@@ -22,7 +23,8 @@ ganz normale Menschen-Situationen. Niemand darf merken, dass er nicht echt ist. 
 | 8 | Sonntag bei Oma | essen, essen, essen |
 | 9 | Die Hochzeit | Ring, Eröffnungstanz, Hochzeitskuss |
 
-**Jedes Mal anders:** Gegenüber, Gäste, Raumfarben, Fragen und Aufgaben werden neu gewürfelt. Dazu kommt eine Tagesform
+**Jedes Mal anders:** Gegenüber, Gäste, Tischsachen, Fragen und Aufgaben werden neu gewürfelt. Über 30 verschiedene Aufgaben: Fliege erschlagen, Unterschrift, High-Five, Kuckuck spielen, Posen nachmachen, Zwinkern, Singen, Dinge fangen, Brille aufsetzen ... Dieselbe kommt nie zweimal direkt hintereinander.
+**Kellner Klaus** kommt aus dem Boden und bringt Nachschub. Nichts taucht einfach so wieder auf. Dazu kommt eine Tagesform
 (Muskelkater, zu viel Kaffee, Schnupfen, trockene Luft, vertauschte Kabel, Bohnen, Glückstag) – sie steht in der Lobby oben.
 Unterwegs kann der Strom ausfallen oder alles wackeln.
 
@@ -42,9 +44,11 @@ Unterwegs kann der Strom ausfallen oder alles wackeln.
 Wer am Mund sitzt, ist im ganzen Körper mit Günthers tiefer Stimme zu hören.
 
 ## Pannen
+Am Anfang passiert wenig: Die Pannen kommen erst nach und nach mit den Leveln dazu, und nie mehrere auf einmal, solange ihr noch lernt.
+
 | Panne | Raum | Lösung |
 |---|---|---|
-| Hirn brennt | Kopf | Feuerlöscher nehmen (E), linke Maustaste |
+| Hirn brennt | Kopf | Feuerlöscher nehmen (E), linke Maustaste. Jeder trägt nur einen; zurückhängen an der Wand mit E |
 | Nase juckt | Kopf | Nase mit E zuhalten und stehen bleiben |
 | Herz rast | Brust | E genau im Takt drücken |
 | Magen läuft über | Bauch | an der Pumpe E hämmern |
@@ -62,6 +66,10 @@ Wer am Mund sitzt, ist im ganzen Körper mit Günthers tiefer Stimme zu hören.
 - **Runter:** durch die Speiseröhre (rosa Ring). **Hoch:** in die Luftröhre (blaue Ringe) stellen.
 - Magensäure ist flüssig: Man schwimmt darin langsam, mit Springen kommt man wieder heraus. Feuerlöscher nach unten halten = fliegen.
 - Mitspieler mit E hochheben, mit der linken Maustaste werfen. Wer getragen wird, hämmert E zum Befreien.
+
+## Updates
+Das Spiel schaut beim Start selbst nach, ob es eine neue Version gibt, lädt sie und startet sich neu. Vorher kommt ein Hinweis mit **Später**.
+Von Hand: Hauptmenü → **Update**. Ausschalten: Einstellungen → Allgemein → *Neue Versionen automatisch laden*. Sterne und Einstellungen bleiben erhalten.
 
 ## Einstellungen (Hauptmenü oder Esc)
 - **Allgemein:** Sprache, Größe der Anzeigen, Sichtfeld, Wackeln und Schwanken der Kamera (bei Übelkeit herunterdrehen), Maus.
