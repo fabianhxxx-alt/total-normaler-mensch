@@ -31,6 +31,7 @@ Unterwegs kann der Strom ausfallen oder alles wackeln.
 ## Ablauf
 1. **Laufen:** Die Beine bringen Günther zum Tisch. Im Bauch gibt es kein Fenster: Wer oben aus den Augen schaut, ruft „STOPP!“, wenn jemand kreuzt.
 2. **Am Tisch (6 Minuten):** Oben steht, was die Person gegenüber gerade will und welcher Steuerplatz dran ist.
+   Zwinkern: Zusammen drückt jemand im Kopf dreimal den blauen Knopf **BLINZELN**, allein reicht am Platz dreimal die Leertaste.
 3. **Ende:** Ist der rosa Balken (Liebe, Eindruck, Stimmung ...) über der Markierung, habt ihr es geschafft. Ist der **Verdacht** voll, seid ihr enttarnt.
 
 ## Steuerplätze (mit E hinsetzen und aufstehen)
